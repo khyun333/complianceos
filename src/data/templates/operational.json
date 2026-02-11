@@ -1,0 +1,80 @@
+{
+  "name": "US Operations & Logistics Readiness",
+  "description": "K-뷰티 브랜드의 미국 운영 체계 점검. 반품, CS, 3PL, 물류 관련 리스크 확인.",
+  "industry": "k-beauty",
+  "risk_type": "operational",
+  "channel": "general",
+  "is_default": true,
+  "items": [
+    {
+      "id": "ops-001",
+      "question": "미국 내 반품 처리 프로세스가 수립되어 있는가?",
+      "description": "FBA 반품 vs 자사 반품 처리 절차. 반품 주소가 미국 내에 있는지 확인",
+      "severity": "high",
+      "category": "returns"
+    },
+    {
+      "id": "ops-002",
+      "question": "영어 CS(고객 서비스) 대응 체계가 있는가?",
+      "description": "Amazon/TikTok 모두 24-48시간 내 영어 응대 필요. 야간 대응 포함",
+      "severity": "high",
+      "category": "cs"
+    },
+    {
+      "id": "ops-003",
+      "question": "3PL 계약에 SLA(서비스 수준 협약)가 포함되어 있는가?",
+      "description": "출고 리드타임, 오배송률, 재고 관리 기준 등 SLA 명시 필요",
+      "severity": "medium",
+      "category": "logistics"
+    },
+    {
+      "id": "ops-004",
+      "question": "제품 보험(Product Liability Insurance)에 가입되어 있는가?",
+      "description": "미국 판매 시 PLI 필수. Amazon은 월 매출 $10K 초과 시 보험 증명 요구",
+      "severity": "high",
+      "category": "legal"
+    },
+    {
+      "id": "ops-005",
+      "question": "수입 통관에 필요한 서류가 준비되어 있는가?",
+      "description": "FDA 화장품 자발적 등록, CBP 통관, 원산지 증명 등",
+      "severity": "high",
+      "category": "import"
+    },
+    {
+      "id": "ops-006",
+      "question": "재고 관리 시스템이 유통기한 추적을 지원하는가?",
+      "description": "화장품 유통기한/PAO(Period After Opening) 관리. FIFO 출고 필수",
+      "severity": "medium",
+      "category": "logistics"
+    },
+    {
+      "id": "ops-007",
+      "question": "리콜 대응 프로세스가 문서화되어 있는가?",
+      "description": "FDA 자발적 리콜 또는 강제 리콜 시 대응 절차. 연락 체계 포함",
+      "severity": "medium",
+      "category": "legal"
+    },
+    {
+      "id": "ops-008",
+      "question": "세금 처리(Sales Tax) 체계가 설정되어 있는가?",
+      "description": "미국 주별 Sales Tax nexus 확인. 자동 징수/납부 시스템 연동 필요",
+      "severity": "medium",
+      "category": "finance"
+    },
+    {
+      "id": "ops-009",
+      "question": "소비자 불만/부작용 보고 체계가 있는가?",
+      "description": "FDA MedWatch 보고 대상이 될 수 있는 부작용 접수 시 대응 절차",
+      "severity": "high",
+      "category": "cs"
+    },
+    {
+      "id": "ops-010",
+      "question": "현지 파트너(에이전시/컨설턴트) 연락 체계가 수립되어 있는가?",
+      "description": "규제/법률/물류 이슈 발생 시 즉시 연락 가능한 현지 파트너",
+      "severity": "low",
+      "category": "operation"
+    }
+  ]
+}

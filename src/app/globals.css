@@ -1,0 +1,64 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --color-brand: 37 99 235;
+    --color-surface: 255 255 255;
+    --radius: 0.5rem;
+  }
+
+  * {
+    @apply border-surface-border;
+  }
+
+  body {
+    @apply bg-surface text-slate-900 antialiased;
+  }
+
+  /* Smooth scrolling */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Better focus styles */
+  :focus-visible {
+    @apply outline-2 outline-offset-2 outline-brand-500;
+  }
+}
+
+@layer components {
+  /* Consistent card style */
+  .card {
+    @apply rounded-lg border border-surface-border bg-surface p-6 shadow-card transition-shadow hover:shadow-card-hover;
+  }
+
+  /* Risk level badges */
+  .badge-risk-low {
+    @apply inline-flex items-center rounded-full bg-green-50 px-2.5 py-0.5 text-xs font-medium text-green-700;
+  }
+  .badge-risk-medium {
+    @apply inline-flex items-center rounded-full bg-amber-50 px-2.5 py-0.5 text-xs font-medium text-amber-700;
+  }
+  .badge-risk-high {
+    @apply inline-flex items-center rounded-full bg-red-50 px-2.5 py-0.5 text-xs font-medium text-red-700;
+  }
+
+  /* Score gauge colors */
+  .score-low {
+    @apply text-risk-high;
+  }
+  .score-medium {
+    @apply text-risk-medium;
+  }
+  .score-high {
+    @apply text-risk-low;
+  }
+}
+
+@layer utilities {
+  .text-balance {
+    text-wrap: balance;
+  }
+}

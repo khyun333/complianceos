@@ -1,0 +1,94 @@
+{
+  "name": "Amazon US Marketplace Policy Compliance",
+  "description": "Amazon Seller Central 정책 기준 상품 페이지/리스팅 점검. K-뷰티 제품 리스팅 시 주의사항.",
+  "industry": "k-beauty",
+  "risk_type": "platform_policy",
+  "channel": "amazon",
+  "is_default": true,
+  "items": [
+    {
+      "id": "amz-001",
+      "question": "상품 타이틀에 'FDA approved' 문구가 없는가?",
+      "description": "FDA는 화장품을 'approve'하지 않음. Amazon에서 즉시 리스팅 제거 사유",
+      "severity": "high",
+      "category": "listing"
+    },
+    {
+      "id": "amz-002",
+      "question": "메인 이미지가 흰색 배경(RGB 255,255,255)인가?",
+      "description": "Amazon 메인 이미지 정책: 순백 배경 필수, 텍스트/로고 금지",
+      "severity": "medium",
+      "category": "listing"
+    },
+    {
+      "id": "amz-003",
+      "question": "Before/After 이미지를 사용하고 있지 않은가?",
+      "description": "Beauty 카테고리에서 before/after 비교 이미지 사용 제한",
+      "severity": "medium",
+      "category": "listing"
+    },
+    {
+      "id": "amz-004",
+      "question": "Bullet points에 medical claim이 없는가?",
+      "description": "'치료', 'cure', 'treat disease' 등의 표현은 리스팅 제거 + 계정 정지 위험",
+      "severity": "high",
+      "category": "listing"
+    },
+    {
+      "id": "amz-005",
+      "question": "Pesticide claim이 없는가? (antibacterial, antifungal 등)",
+      "description": "EPA pesticide claim에 해당하면 Amazon에서 즉시 제거. 'antibacterial' 표현 포함",
+      "severity": "high",
+      "category": "listing"
+    },
+    {
+      "id": "amz-006",
+      "question": "Restricted ingredients가 포함되어 있지 않은가?",
+      "description": "Amazon 금지 성분 목록 확인. 예: 특정 hydroquinone 농도, mercury 포함 성분",
+      "severity": "high",
+      "category": "ingredient"
+    },
+    {
+      "id": "amz-007",
+      "question": "A+ Content에 경쟁사 비교 표현이 없는가?",
+      "description": "A+ Content에서 타사 제품 직접 비교 또는 언급 금지",
+      "severity": "medium",
+      "category": "listing"
+    },
+    {
+      "id": "amz-008",
+      "question": "리뷰 유도/인센티브 표현이 없는가?",
+      "description": "인서트 카드에 '리뷰 작성 시 할인' 등 표현 → 계정 정지 사유",
+      "severity": "high",
+      "category": "policy"
+    },
+    {
+      "id": "amz-009",
+      "question": "가격 표시가 MSRP/비교 가격 정책을 준수하는가?",
+      "description": "'원래 $100 → 지금 $20' 같은 과도한 할인 표시는 정책 위반 가능",
+      "severity": "low",
+      "category": "listing"
+    },
+    {
+      "id": "amz-010",
+      "question": "상품 설명에 외부 사이트 URL이 포함되어 있지 않은가?",
+      "description": "Amazon 외부로 트래픽 유도하는 URL 삽입 금지",
+      "severity": "medium",
+      "category": "policy"
+    },
+    {
+      "id": "amz-011",
+      "question": "FBA 라벨링 요구사항을 충족하는가? (FNSKU, suffocation warning 등)",
+      "description": "FBA 입고 시 FNSKU 바코드, 폴리백 질식 경고 등 필수",
+      "severity": "medium",
+      "category": "operation"
+    },
+    {
+      "id": "amz-012",
+      "question": "카테고리별 인증서(Certificate)가 준비되어 있는가?",
+      "description": "Beauty 카테고리 ungating 시 제조사 인보이스/인증서 필요할 수 있음",
+      "severity": "medium",
+      "category": "policy"
+    }
+  ]
+}
